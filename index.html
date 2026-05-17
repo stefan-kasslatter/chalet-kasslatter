@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chalet Kasslatter | Dolomites Stay & Booking</title>
+    <meta
+      name="description"
+      content="A peaceful chalet and short-term rental in Runcadic, Val Gardena, in the Italian Dolomites."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Chalet Kasslatter home">
+        <img src="Chalet Kasslatter_upper.png" alt="Chalet Kasslatter" />
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#stay">Stay</a>
+        <a href="#booking">Booking</a>
+        <a href="#location">Location</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="header-action" href="#booking">Check Dates</a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-label="Chalet Kasslatter introduction">
+        <div class="hero-media">
+          <img src="images/chalet_terrace.jpeg" alt="Terrace view from Chalet Kasslatter across the Dolomites" />
+          <div class="hero-badge">
+            <img src="Chalet Kasslatter_upper.png" alt="" />
+          </div>
+        </div>
+        <div class="hero-content">
+          <p class="eyebrow">Runcadic - Val Gardena - Italian Dolomites</p>
+          <h1>Private alpine calm above Val Gardena.</h1>
+          <p class="hero-copy">
+            Chalet Kasslatter is a small short-term rental for guests who want quiet design,
+            direct access to Val Gardena, and a warm base between hikes, ski days, and village dinners.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#booking">Start Booking</a>
+            <a class="button secondary" href="#stay">Explore the Chalet</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="quick-facts" aria-label="Property highlights">
+        <div>
+          <span>Guests</span>
+          <strong>Up to 6</strong>
+        </div>
+        <div>
+          <span>Bedrooms</span>
+          <strong>2 + sofa room</strong>
+        </div>
+        <div>
+          <span>Setting</span>
+          <strong>Dolomites</strong>
+        </div>
+        <div>
+          <span>Best for</span>
+          <strong>Ski & hike</strong>
+        </div>
+      </section>
+
+      <section class="photo-story" aria-label="Chalet Kasslatter views and terrace">
+        <figure class="photo-large">
+          <img src="images/chalet_view flag.jpeg" alt="Wide Dolomites view from Chalet Kasslatter with local flag" />
+          <figcaption>Open views across Val Gardena from the chalet grounds.</figcaption>
+        </figure>
+        <div class="photo-stack">
+          <figure>
+            <img src="images/chalet_breakfast.jpeg" alt="Breakfast on the terrace with mountain views" />
+            <figcaption>Breakfast outside when the morning light is right.</figcaption>
+          </figure>
+          <figure>
+            <img src="images/chalet_garden.jpeg" alt="Green summer garden and Dolomites view" />
+            <figcaption>Garden space with a wide summer view.</figcaption>
+          </figure>
+          <figure>
+            <img src="images/chalet_garden winter.jpeg" alt="Snowy winter garden at Chalet Kasslatter" />
+            <figcaption>Winter quiet, with the slopes and villages close by.</figcaption>
+          </figure>
+          <figure>
+            <img src="images/chalet_view winter sunset.jpeg" alt="Winter sunset over the Dolomites from Chalet Kasslatter" />
+            <figcaption>Soft winter sunsets above the valley.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section split" id="stay">
+        <div class="section-copy">
+          <p class="eyebrow">The stay</p>
+          <h2>A compact mountain home with the essentials handled.</h2>
+          <p>
+            Designed as a simple, comfortable base, the chalet brings together warm timber tones,
+            practical living spaces, two bedrooms, and an additional sofa-bed room for flexible stays.
+          </p>
+        </div>
+        <div class="feature-grid">
+          <article>
+            <span>01</span>
+            <h3>Arrival ready</h3>
+            <p>Clear check-in instructions, parking guidance, and a smooth guest handover.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Mountain rhythm</h3>
+            <p>Two bedrooms plus a sofa-bed room for slow breakfasts and relaxed evenings together.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Local access</h3>
+            <p>Close to the villages, slopes, trails, and restaurants of Val Gardena.</p>
+          </article>
+          <article>
+            <span>04</span>
+            <h3>Short stays</h3>
+            <p>Built around flexible booking requests for weekends, holidays, and weekly stays.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section booking-section" id="booking">
+        <div class="booking-intro">
+          <p class="eyebrow">Booking platform</p>
+          <h2>Check your dates and send a stay request.</h2>
+          <p>
+            This first version estimates the stay and prepares an inquiry. Availability and payment
+            integration can be connected next.
+          </p>
+        </div>
+
+        <div class="booking-shell">
+          <form class="booking-form" id="bookingForm">
+            <div class="field-row">
+              <label>
+                Arrival
+                <input id="checkIn" name="checkIn" type="date" required />
+              </label>
+              <label>
+                Departure
+                <input id="checkOut" name="checkOut" type="date" required />
+              </label>
+            </div>
+
+            <div class="field-row">
+              <label>
+                Guests
+                <input id="guests" name="guests" type="number" min="1" max="6" value="2" required />
+              </label>
+              <label>
+                Season
+                <select id="season" name="season">
+                  <option value="210">Standard season</option>
+                  <option value="290">Winter peak</option>
+                  <option value="260">Summer peak</option>
+                  <option value="180">Quiet season</option>
+                </select>
+              </label>
+            </div>
+
+            <label>
+              Your name
+              <input id="guestName" name="guestName" type="text" placeholder="Full name" required />
+            </label>
+
+            <label>
+              Email
+              <input id="guestEmail" name="guestEmail" type="email" placeholder="you@example.com" required />
+            </label>
+
+            <label>
+              Notes
+              <textarea
+                id="notes"
+                name="notes"
+                rows="4"
+                placeholder="Tell us who is coming, preferred arrival time, or any questions."
+              ></textarea>
+            </label>
+
+            <button class="button primary form-button" type="submit">Prepare Booking Request</button>
+            <p class="form-note">No payment is taken on this demo. The request opens as an email draft.</p>
+          </form>
+
+          <aside class="booking-summary" aria-live="polite">
+            <div class="summary-top">
+              <span>Estimated stay</span>
+              <strong id="estimateTotal">Select dates</strong>
+            </div>
+            <dl>
+              <div>
+                <dt>Nights</dt>
+                <dd id="summaryNights">-</dd>
+              </div>
+              <div>
+                <dt>Nightly rate</dt>
+                <dd id="summaryRate">-</dd>
+              </div>
+              <div>
+                <dt>Guests</dt>
+                <dd id="summaryGuests">2</dd>
+              </div>
+              <div>
+                <dt>Cleaning</dt>
+                <dd>EUR 95</dd>
+              </div>
+            </dl>
+            <div class="availability">
+              <h3>Sample availability</h3>
+              <div class="calendar" aria-label="Sample availability calendar">
+                <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+                <button type="button">1</button><button type="button">2</button><button type="button" class="held">3</button>
+                <button type="button" class="held">4</button><button type="button">5</button><button type="button">6</button><button type="button">7</button>
+                <button type="button">8</button><button type="button">9</button><button type="button">10</button>
+                <button type="button">11</button><button type="button" class="held">12</button><button type="button" class="held">13</button><button type="button">14</button>
+                <button type="button">15</button><button type="button">16</button><button type="button">17</button>
+                <button type="button">18</button><button type="button">19</button><button type="button">20</button><button type="button">21</button>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section location-section" id="location">
+        <div class="location-intro">
+          <div>
+            <p class="eyebrow">Location</p>
+            <h2>Runcadic, above Val Gardena in South Tyrol.</h2>
+          </div>
+          <p>
+            Runcadic, also known as Roncadizza, sits southwest of Ortisei on the quiet side
+            of Val Gardena. It is an easy base for the villages, lifts, hiking routes, and
+            Dolomite passes around South Tyrol.
+          </p>
+        </div>
+
+        <div class="map-layout">
+          <iframe
+            title="Map showing Runcadic / Roncadizza in Val Gardena, South Tyrol"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=11.55%2C46.50%2C11.73%2C46.62&amp;layer=mapnik&amp;marker=46.574%2C11.645"
+            loading="lazy"
+          ></iframe>
+          <div class="arrival-panel">
+            <h3>Getting there</h3>
+            <div class="route-list">
+              <article>
+                <span>CH</span>
+                <p>From Switzerland, drive via Chur, the Engadin or Reschen route, then continue toward Bolzano and Val Gardena.</p>
+              </article>
+              <article>
+                <span>DE</span>
+                <p>From southern Germany, the classic route is Munich, Innsbruck, Brenner motorway, Chiusa/Klausen, then Val Gardena.</p>
+              </article>
+              <article>
+                <span>AT</span>
+                <p>From Austria, come through Innsbruck and the Brenner Pass, exiting toward Chiusa/Klausen for the valley road.</p>
+              </article>
+              <article>
+                <span>IT</span>
+                <p>From Italy, approach via the A22 motorway to Bolzano or Chiusa/Klausen, then follow signs to Ortisei and Val Gardena.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <div class="mountain-gallery" aria-label="Nearby Dolomite landmarks">
+          <figure>
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Sassolungo.jpg/1280px-Sassolungo.jpg"
+              alt="Sassolungo mountain in Val Gardena"
+              loading="lazy"
+            />
+            <figcaption>Sassolungo</figcaption>
+          </figure>
+          <figure>
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Schlern_aus_Tisens_Kastelruth.jpg/1280px-Schlern_aus_Tisens_Kastelruth.jpg"
+              alt="Sciliar mountain seen from Castelrotto"
+              loading="lazy"
+            />
+            <figcaption>Sciliar</figcaption>
+          </figure>
+          <figure>
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Sella_group_panorama.jpg/1280px-Sella_group_panorama.jpg"
+              alt="Sella Group panorama in the Dolomites"
+              loading="lazy"
+            />
+            <figcaption>Sella Group</figcaption>
+          </figure>
+          <figure>
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Rosarium_Uhrerhof_Pufels.JPG/1280px-Rosarium_Uhrerhof_Pufels.JPG"
+              alt="Bulla / Pufels above Val Gardena"
+              loading="lazy"
+            />
+            <figcaption>Bulla / Pufels</figcaption>
+          </figure>
+        </div>
+
+        <p class="image-credit">
+          Landmark images: Sassolungo by Frieda/Zoltar, Sciliar by Wolfgang Moroder,
+          Sella by Dmitry A. Mottl, Bulla/Pufels by Feuermond16 via Wikimedia Commons.
+          Map data: OpenStreetMap contributors.
+        </p>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Ask about your stay at Chalet Kasslatter.</h2>
+          <p>
+            Send your preferred dates, group size, and any questions about arrival, seasons,
+            or longer stays. We will come back with availability and the best option for your visit.
+          </p>
+        </div>
+        <a class="button secondary" href="mailto:reception@chalet-kasslatter.com">reception@chalet-kasslatter.com</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <img src="Chalet Kasslatter_lower.png" alt="Chalet Kasslatter" />
+      <p>Chalet Kasslatter - Runcadic, Val Gardena</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
